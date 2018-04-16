@@ -3,8 +3,10 @@
 
 Kalba parašyta su JavaScript bei jQuery biblioteka, perkurta remiantis [Mark'o Asgaard'o LOLCODE interpretatoriumi](http://asgaard.co.uk/misc/loljs/).
 
-# Funkcijos
 
+## Programos pradžia
+
+Programą galima pradėti su `LABAS `ir baigti su `IKI `arba `ATE`
 
 
 
