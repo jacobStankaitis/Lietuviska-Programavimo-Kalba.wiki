@@ -7,24 +7,13 @@ Kalba parašyta su JavaScript bei jQuery biblioteka, perkurta remiantis [Mark'o 
 
 
 
-Contents
-Comments and Whitespace 
-IO 
-Variables and Types 
-Arrays 
-Control 
-Looping 
-Operators 
-Functions 
-Escape sequences
-BTW: Sorry but your back and forward buttons won't work :( I did my best but the window breaks with 'real' links in the contents
 
-Komentarai ir tuščios vietos(whitespace)
+## Komentarai ir tuščios vietos(whitespace)
 
 Tuščia vieta dažniausiai ignoruojama. 
 Komentarus galima parašyti įvairiai. Galima naudoti `TA PRASME` arba `NORIU PASIREIKSTI` vienos eilutėms komentarams. Kelių eilučių komentarams patartina naudoti `NESAMONES` komentaras `NESVARBU`
 
-I/O (Įvestis/Išvestis)
+## I/O (Įvestis/Išvestis)
 
 Galima įvesti naudojant komandą `IVESK KINTAMASIS` arba `DUOK MAN KINTAMASIS`, kur `KINTAMASIS` yra kintamojo, kurį norite gauti, pavadinimas.
 
@@ -34,27 +23,27 @@ Yra įmanoma sulieti išvestį su funkcija `SUKISTI`: `PARASYK SUKISTI KINTAMASI
 
 Norint išvestimi neišvesti `\n` reikia padėti šauktuką(!): `PARASYK "Išvestis"!`
 
-Kintamieji ir tipai
+## Kintamieji ir tipai
 
 Kintamieji deklaruojami `AŠ TURIU KINTAMASIS` be pradinės reikšmės arba su `PAS MANE YRA KINTAMASIS KURIS YRA KINTAMASIS`. `KURIS YRA` deklaruoja kintamojo būseną.
 
-Kintamųjų tipai
+### ## Kintamųjų tipai
 
 Yra keletas kintamųjų tipų, tačiau jie dar nelabai veikia 
 
-Ciklai
+## Ciklai
 
 Ciklai gali būti rašomi keliais būdais
-Baigtinis ciklas:
+### Baigtinis ciklas:
 `AS ESU CIKLE <ciklo pavadinimas> <MAZINU/DIDINU> <kintamasis> KOL <ATRODO KAD/MAZESNIS IS/DIDESNIS IS> <KINTAMASIS> IR <KINTAMASIS nr2> /* kodas */ ISEINAME IS CIA <ciklo pavadinimas>`
 
-Begalinis ciklas:
+### Begalinis ciklas:
 `DABAR PRADESIME SUKTIS RATUKU /* kodas */ ISEINAME IS CIA`
 
 Ciklus taip pat galima nutraukti su `BAIGIAM`
 
 
-Operatoriai
+## Operatoriai
 
 Yra keli operatoriai kalboje 
 
@@ -69,7 +58,7 @@ MAZESNIS IS
 
 kurie reiškia +, -, *, /, % (modulus), max arba min paeiliui. 
 
-Loginiai operatoriai
+### Loginiai operatoriai
 
 ATRODO KAD (==)
 ,
@@ -88,7 +77,7 @@ Galima padaryti ir sunkiau, pvz.:
 `PARASYK SUMA IS DAUGYBA IS 1 IR 2 IR SKIRTUMAS IS 5 IR 4`
 Veiksmai atrodys maždaug (1*2)+(5-4)
 
-Palyginimai
+## Palyginimai
 
 Galima parašyti palyginimą įvairiais būdais:
 `ATRODO KAD KINTAMASIS IR <DIDESNIS/MAZESNIS> IS X IR Y`
@@ -97,7 +86,7 @@ arba
 abu reikia uzdaryti su `VISKAS`
 
 
-Procedūros/Funkcijos
+## Procedūros/Funkcijos
 
 Galima parašyti funkcijas taip:
 `DABAR DARYK TAIP <funkcijos pavadinimas> PARAMETRAS <parametro kintamasis> IR PARAMETRAS <parametro kintamasis>
@@ -117,7 +106,7 @@ TAI VA TAIP DARYK`
 ir išvedame rezultatus
 `PARASYK  <funkcijos pavadinimas>`
 
-Tolesnė `strings` manipuliacija 
+## Tolesnė `strings` manipuliacija 
 
 
 ":""    TA PRASME `"` netraktuojamas
