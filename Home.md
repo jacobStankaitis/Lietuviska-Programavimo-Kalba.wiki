@@ -29,9 +29,41 @@ Norint išvestimi neišvesti `\n` reikia padėti šauktuką(!): `PARASYK "Išves
 
 Kintamieji deklaruojami `AŠ TURIU KINTAMASIS` be pradinės reikšmės arba su `PAS MANE YRA KINTAMASIS KURIS YRA KINTAMASIS`. `KURIS YRA` deklaruoja kintamojo būseną.
 
-### ## Kintamųjų tipai
+## Kintamųjų tipai
 
-Yra keletas kintamųjų tipų, tačiau jie dar nelabai veikia 
+Yra keletas kintamųjų tipų: 
+Būlio (boolean) tipo: `LOGIKA`
+Skaičiaus (integer) tipo: `SKAICIUS `arba `NUMERIS`
+Masyvo tipo: `KRUVA`
+Žodinio tipo (string): `RAIDES`
+
+Norint pakeisti į kintamąjį į konkretų tipą galime naudoti `PAVERSK I`
+pvz
+`LABAS`
+   `PAS MANE YRA OBUOLYS KURIS YRA 12`
+   `OBUOLYS PAVERSK I LOGIKA          TA PRASME obuolys == true(tiesa)`
+`IKI`
+
+#Masyvai
+
+`PAS MANE YRA KRUVA KURIS YRA 1 IR 2 IR 3`
+`TA PRASME KRUVA = [1, 2, 3]`
+`PAS MANE YRA VELKRUVA KURIS YRA TURI NOTHING`
+`TA PRASME VELKRUVA = []`
+
+Norint pasiekti masyvo elemetus reikia naudoti `!`:
+`PAS MANE YRA MASYVAS KURIS YRA 1 IR 2 IR 3`
+`PARASYK MASYVAS!0`
+`PARASYK MASYVAS!1`
+`PARASYK MASYVAS!3`
+
+`Taip pat su `!` galima ir suteikti reikšmę masyvo elementams. Tai reiškia, kad įmanomi ir n-dimensiniai masyvai.`
+`PAS MANE YRA MASYVAS KURIS YRA NIEKO`
+`MASYVAS!0 DABAR YRA NEMELAS IR NETIESA`
+`MASYVAS!1 DABAR YRA 0 IR 1`
+`TA PRASME MASYVAS = [[false, true], [0, 1]]`
+
+Taip pat masyvų(pirmo lygio) ir raidinių sakinių ilgį galima patikrinti su operatoriumi `ILGIS SITO`
 
 ## Ciklai
 
@@ -79,6 +111,11 @@ Galima padaryti ir sunkiau, pvz.:
 `PARASYK SUMA IS DAUGYBA IS 1 IR 2 IR SKIRTUMAS IS 5 IR 4`
 Veiksmai atrodys maždaug (1*2)+(5-4)
 
+## Loginiai palyginimai
+Galima pasirinkti iš didelio pasirinkimo funkcijų išreikšta tiesą arba netiesą (true/false). 
+true arba tiesą galima išreikšti funkcijomis: `TEISYBE`, `TIESA `ir `NEMELAS`
+false arba netiesą galima išreikšt funkcijomis: `MELAS`, `NETIESA `ir `NETEISYBE`
+
 ## Palyginimai
 
 Galima parašyti palyginimą įvairiais būdais:
@@ -107,6 +144,10 @@ TAI VA TAIP DARYK`
 
 ir išvedame rezultatus
 `PARASYK  <funkcijos pavadinimas>`
+
+##Casting arba kintamojo duomenų tipo vertimas
+
+Galima keisti kintamojo duomenų tipą su `PADARYK `
 
 ## Tolesnė `strings` manipuliacija 
 
